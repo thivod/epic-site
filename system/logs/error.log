@@ -1,0 +1,18 @@
+[Fri, 22 May 2026 16:13:50 -0300] [OTS_MonstersList.php] Fatal error: Cannot load monsters.xml (C:/TVP/data/monster/monsters.xml). Error: Array
+(
+    [type] => 2
+    [message] => DOMDocument::load(): parsing XML declaration: '?>' expected in C:/TVP/data/monster/monsters.xml, line: 1
+    [file] => C:\xampp\htdocs\myaac-1.8.9\system\libs\pot\OTS_MonstersList.php
+    [line] => 70
+)
+
+[Fri, 22 May 2026 16:13:50 -0300] [OTS_SpellsList.php] Fatal error: Cannot load spells.xml. File does not exist. (C:/TVP/data/spells/spells.xml).
+[Fri, 22 May 2026 23:38:47 -0300] [OTS_MonstersList.php] Fatal error: Cannot load monsters.xml (C:/TVP/data/monster/monsters.xml). Error: Array
+(
+    [type] => 2
+    [message] => DOMDocument::load(): parsing XML declaration: '?&gt;' expected in C:/TVP/data/monster/monsters.xml, line: 1
+    [file] => C:\xampp\htdocs\myaac-1.8.9\system\libs\pot\OTS_MonstersList.php
+    [line] => 70
+)
+
+[Fri, 22 May 2026 23:38:47 -0300] [OTS_SpellsList.php] Fatal error: Cannot load spells.xml. File does not exist. (C:/TVP/data/spells/spells.xml).
